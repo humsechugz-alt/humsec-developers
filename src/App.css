@@ -1,0 +1,161 @@
+.container {
+  max-width: 1150px;
+  margin: auto;
+  padding: 25px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #263244;
+  padding-bottom: 20px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.logo span,
+.hero h1 span {
+  color: #58a6ff;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: #a5b4c8;
+}
+
+nav a:hover {
+  color: #58a6ff;
+}
+
+.hero {
+  padding: 100px 0;
+}
+
+.badge {
+  color: #58a6ff;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 75px);
+  max-width: 850px;
+  line-height: 1.1;
+  margin: 25px 0;
+}
+
+.hero h1 span {
+  display: block;
+}
+
+.description {
+  max-width: 700px;
+  font-size: 20px;
+  color: #a5b4c8;
+  line-height: 1.6;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.actions a {
+  padding: 14px 24px;
+  border-radius: 8px;
+}
+
+.primary {
+  background: #238636;
+  color: white;
+}
+
+.secondary {
+  border: 1px solid #58a6ff;
+  color: #58a6ff;
+}
+
+section h2 {
+  font-size: 32px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+article {
+  background: #111827;
+  border: 1px solid #263244;
+  border-radius: 14px;
+  padding: 25px;
+  transition: transform 0.2s;
+}
+
+article:hover {
+  transform: translateY(-5px);
+}
+
+article span {
+  color: #58a6ff;
+}
+
+article p {
+  color: #a5b4c8;
+  line-height: 1.6;
+}
+
+.support {
+  margin-top: 70px;
+  padding: 40px;
+  border-radius: 14px;
+  background: #111827;
+  border: 1px solid #263244;
+}
+
+.support p {
+  color: #a5b4c8;
+}
+
+.support a {
+  color: #58a6ff;
+}
+
+footer {
+  margin-top: 60px;
+  padding: 30px;
+  border-top: 1px solid #263244;
+  text-align: center;
+  color: #8b949e;
+}
+
+footer p {
+  margin: 5px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero {
+    padding: 65px 0;
+  }
+
+  .support {
+    padding: 25px;
+  }
+}
